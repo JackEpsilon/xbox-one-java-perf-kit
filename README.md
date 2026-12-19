@@ -1,4 +1,4 @@
-Xbox One / One X - Minecraft Java 1.21.11 Performance Kit
+Xbox One / One S / One X - Minecraft Java 1.21.11 Performance Kit
 =========================================================
 Works on the normal BBC Launcher Xbox One build (1.0.57.0, v623-public). No patched launcher needed.
 Do NOT use the 1.0.623.0 builds; those are Series X|S only.
