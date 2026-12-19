@@ -29,7 +29,7 @@ Result on an Xbox One X at 1080p: about 36-39 FPS before, 65-85+ FPS after.
 5) In-game settings
    - Sodium > Advanced: Use Persistent Mapping OFF
    - Sodium > Performance: Chunk update threads 2-4, Always defer chunk updates ON
-   - Clouds off, biome blend off, entity shadows off. Max framerate: 60 (or 120 on a 120 Hz/VRR TV)
+   - If facing stuttering and lag turn Clouds off, biome blend off, entity shadows off. Max framerate: 60 (or 120 on a 120 Hz/VRR TV)
    - Legacy4J: Animated Character OFF (paper doll costs ~10 FPS)
    - Legacy4J: Save Cache OFF (stops lost builds when storage is full)
 
