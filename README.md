@@ -1,4 +1,4 @@
-Xbox One / One S / One X - Minecraft Java 1.21.11 Performance Kit
+Xbox One / One X - Minecraft Java 1.21.11 Performance Kit
 =========================================================
 Works on the normal BBC Launcher Xbox One build (1.0.57.0, v623-public). No patched launcher needed.
 Do NOT use the 1.0.623.0 builds; those are Series X|S only.
@@ -29,7 +29,7 @@ Result on an Xbox One X at 1080p: about 36-39 FPS before, 65-85+ FPS after.
 5) In-game settings
    - Sodium > Advanced: Use Persistent Mapping OFF
    - Sodium > Performance: Chunk update threads 2-4, Always defer chunk updates ON
-   - Clouds off, biome blend off, entity shadows off. Max framerate: 60 (or 120 on a 120 Hz/VRR TV)
+   - If facing stuttering and lag turn Clouds off, biome blend off, entity shadows off. Max framerate: 60 (or 120 on a 120 Hz/VRR TV)
    - Legacy4J: Animated Character OFF (paper doll costs ~10 FPS)
    - Legacy4J: Save Cache OFF (stops lost builds when storage is full)
 
