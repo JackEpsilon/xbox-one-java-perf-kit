@@ -1,0 +1,10 @@
+-Xms2G
+-XX:+UseG1GC
+-XX:MaxGCPauseMillis=30
+-XX:+ParallelRefProcEnabled
+-XX:+DisableExplicitGC
+-XX:G1HeapRegionSize=4M
+-XX:G1ReservePercent=20
+-XX:ParallelGCThreads=6
+-XX:ConcGCThreads=2
+-XX:-ClassUnloadingWithConcurrentMark

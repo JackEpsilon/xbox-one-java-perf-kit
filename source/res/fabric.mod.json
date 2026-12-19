@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "xbox_provoking_fix",
+  "version": "0.1.0",
+  "name": "Xbox Provoking Vertex Fix",
+  "description": "Private test mod: switches OpenGL to the first-vertex convention so the Xbox One Mesa/D3D12 layer can skip its slow per-draw index reordering for flat-shaded geometry (Sodium).",
+  "environment": "client",
+  "mixins": ["xbox_provoking_fix.mixins.json"],
+  "depends": { "fabricloader": ">=0.15", "minecraft": "1.21.11" }
+}
