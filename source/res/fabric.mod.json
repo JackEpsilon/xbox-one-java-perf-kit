@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "xbox_provoking_fix",
+  "id": "xbox_no_disk_warning",
   "version": "0.1.0",
-  "name": "Xbox Provoking Vertex Fix",
-  "description": "Private test mod: switches OpenGL to the first-vertex convention so the Xbox One Mesa/D3D12 layer can skip its slow per-draw index reordering for flat-shaded geometry (Sodium).",
+  "name": "Xbox No Low-Disk Screen",
+  "description": "Private: skips the 'Warning! Low disk space!' screen when opening a world and logs the free space Java sees. The in-game low-disk toast still works.",
   "environment": "client",
-  "mixins": ["xbox_provoking_fix.mixins.json"],
+  "mixins": ["xbox_no_disk_warning.mixins.json"],
   "depends": { "fabricloader": ">=0.15", "minecraft": "1.21.11" }
 }

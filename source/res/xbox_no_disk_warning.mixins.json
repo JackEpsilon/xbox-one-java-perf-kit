@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "xboxnodiskwarning.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LevelStorageSessionMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
